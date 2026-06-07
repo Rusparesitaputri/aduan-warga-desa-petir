@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo-instansi.png') }}" class="w-20 h-20 shadow-sm" alt="Logo">
